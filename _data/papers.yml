@@ -35,7 +35,7 @@
   date: 2025-05-05
   featured: true
   badge:
-    icon: "11"
+    icon: "12"
     text: "citations"
 
 - title: "neurons for mother–baby bonding!"
@@ -43,7 +43,7 @@
   date: 2024-07-25
   featured: true
   badge:
-    icon: "23"
+    icon: "24"
     text: "citations"
 
 - title: "squeakout, autoencoder for vocal segmentation"
