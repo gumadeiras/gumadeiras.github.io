@@ -59,7 +59,7 @@
   date: 2022-01-23
   featured: false
   badge:
-    icon: "26"
+    icon: "27"
     text: "citations"
 
 - title: "vocalmat: parameter-free vocal detection"
@@ -75,7 +75,7 @@
   date: 2021-03-11
   featured: false
   badge:
-    icon: "14"
+    icon: "15"
     text: "citations"
 
 - title: "arithmetic datapaths for binary multipliers"
